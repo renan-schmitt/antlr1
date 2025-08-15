@@ -1,0 +1,10 @@
+INSERT INTO product (id, name, price, description, category) VALUES (1, 'Laptop', 1500.50, 'High-performance laptop', 'Electronics');
+INSERT INTO product (id, name, price, description, category) VALUES (2, 'Headphones', 200.00, 'Noise-cancelling headphones', 'Electronics');
+INSERT INTO product (id, name, price, description, category) VALUES (3, 'Coffee Mug', 10.50, 'Ceramic coffee mug', 'Kitchenware');
+INSERT INTO product (id, name, price, description, category) VALUES (4, 'Backpack', 75.00, 'Durable travel backpack', 'Accessories');
+INSERT INTO product (id, name, price, description, category) VALUES (5, 'Desk Lamp', 35.00, 'LED desk lamp', 'Furniture');
+INSERT INTO product (id, name, price, description, category) VALUES (6, 'T-shirt', 20.00, 'Cotton t-shirt', 'Clothing');
+INSERT INTO product (id, name, price, description, category) VALUES (7, 'Running Shoes', 120.00, 'Comfortable running shoes', 'Footwear');
+INSERT INTO product (id, name, price, description, category) VALUES (8, 'Smartphone', 899.99, 'Latest model smartphone', 'Electronics');
+INSERT INTO product (id, name, price, description, category) VALUES (9, 'Wristwatch', 250.00, 'Luxury wristwatch', 'Accessories');
+INSERT INTO product (id, name, price, description, category) VALUES (10, 'Gaming Console', 500.00, 'Next-gen gaming console', 'Electronics');
